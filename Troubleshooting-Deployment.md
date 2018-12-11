@@ -1,5 +1,5 @@
 # Overview
-Below are some tips and tricks to try and get Maven, Eclipse, and Tomcat to work harmoniously
+Below are some tips and tricks to try and get Maven, Eclipse, and Tomcat to work harmoniously in development
 
 ## Is Eclipse up to date?
 This troubleshooting was written for Eclipse Photon (2018-2019)
