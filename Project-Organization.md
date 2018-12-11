@@ -7,7 +7,7 @@ At the top level this project follows the general Maven guidelines for project s
 This folder contains all of our java code used for our project. Currently most code is in the path us/mn/state/health/lims, which is planned to be changed to a shorter path. (Current blocker is this will interfere with the plugins as they rely on this structure)
 
 ## src/main/resources/
-This folder contains various system resources used in OpenELIS. Resources placed here are visible to the application, but not the client. If you need to open a file located here in the program, you can use the class loader to access them (an example of which is in PluginLoader.java)
+This folder contains various system resources used in OpenELIS. Resources placed here are visible to the application, but not the client. If you need to open a file located here in the program, you can use the class loader to access them (an example of which is in PluginLoader.java). Examples of resources placed here are language files (message_en_US.properties), and hibernate mapping files.
 
 ## src/main/webapp/
 This folder contains things that will be contained in the toplevel directory of the webapp. Things that belong here are files that need to be accessible to the client browser (javascript, css, jsp, etc.). As well, the META-INF and WEB-INF folders are located here.
